@@ -1,6 +1,6 @@
 # About this preview release
 
-This release of Firefox Reality for PC platforms is a preview release intended to give users interested in testing some of the features of Firefox Reality.
+This release of Firefox Reality for PC platforms is a preview release intended for users interested in testing some of the features of Firefox Reality.
 
 The intent is to support the following:
 * Full-featured browsing without leaving your VR headset.
