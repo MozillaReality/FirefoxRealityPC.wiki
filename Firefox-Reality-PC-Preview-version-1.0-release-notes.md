@@ -13,6 +13,7 @@ The intent is to support the following:
 The following features are planned for future releases:
 * Support for WebVR/WebXR experiences.
 * Playback of DRM-controlled media.
+* Private-browsing mode.
 
 ## Known issues:
 
