@@ -17,6 +17,5 @@ The following features are planned for future releases:
 ## Known issues:
 
 - The browser window cannot be resized.
-- Making a media element fullscreen does not yet automatically switch to Firefox Reality's movie mode.
 - Movie mode does not yet automatically adjust to the aspect ratio of the media and letterboxing/pillarboxing will occur.
 - The user must manually select the projection for 360° videos.
