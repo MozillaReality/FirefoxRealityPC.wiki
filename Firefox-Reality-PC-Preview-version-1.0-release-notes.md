@@ -18,5 +18,5 @@ The following features are planned for future releases:
 ## Known issues:
 
 - The browser window cannot be resized.
-- Movie mode does not yet automatically adjust to the aspect ratio of the media and letterboxing/pillarboxing will occur.
+- Movie mode does not yet automatically adjust to the aspect ratio of the media and letterboxing/pillarboxing will occur for videos that are not in 16:9 aspect ratio.
 - The user must manually select the projection for 360° videos.
